@@ -1,0 +1,124 @@
+body {
+  color:black;
+  background-color:light yellow;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+ background-color: black;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+}
+
+h1 {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+table {
+  border: 1px solid black;
+  margin: 20px auto;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 12px 18px;
+  text-align: center;
+}
+
+th {
+  background-color: purple;
+  color: white;
+}
+
+form {
+  max-width: 560px;
+  margin:15px auto;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 10px;
+  box-shadow: 0 3px 7px rgba(35, 32, 68, 0.15);
+}
+
+fieldset {
+  border: 2px solid #8178b5;
+  margin-bottom: 15px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px;
+  border: 1px solid #aaa5c2;
+  background-color: white;
+  color: #29263d;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+select:focus {
+  border-color: #6554a4;
+}
+
+.radio-label {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.trainer {
+  display: inline-block;
+  width: 49%;
+  vertical-align: top;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 7px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #57439e;
+}
+
+button:disabled {
+  background-color: #999;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+#finalMessage {
+  border: 2px solid #36865b;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+#finalMessage:empty {
+  display: none;
+}
